@@ -135,7 +135,7 @@ export function App() {
     <div className="page">
       <header className="top">
         <div className="brand">
-          <img src="/qc-icon.png" alt="" width={32} height={32} />
+          <img src={`${import.meta.env.BASE_URL}qc-icon.png`} alt="" width={32} height={32} />
           <span className="wordmark">
             <b>QORE</b>CHAIN
           </span>
